@@ -1,8 +1,7 @@
 # Ultrasound Image Enhancement using GANs
 
 **Course:** AI in HealthCare (AIHC) Project  
-**Author:** Debabrata Kalita (`B230899EP`)  
-**Guide:** Dr. Ninitha  
+
 
 ---
 
